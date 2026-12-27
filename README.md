@@ -24,7 +24,7 @@ Failure Analysis
 - Functional test failure diagnostics 
 - Identification of measurements above and below specfied limits 
 
-Instalations 
+Installations 
 - Clone the repository: git clone https://github.com/ThOmaSalBerT09/Semiconductor-Wafer-Analysis.git
 cd Semiconductor-Wafer-Analysis
 - Create a Python virtual environment: python3 -m venv .venv
